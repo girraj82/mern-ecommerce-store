@@ -14,7 +14,3 @@ A portfolio store built with React, Redux Toolkit, Vite, Express and MongoDB. Ne
 6. Run `npm run dev` and open [the shop](http://127.0.0.1:5173/shop).
 
 This is a local demonstration. PayPal requires separate sandbox configuration. Sample products have fictional prices and AI-generated photos.
-
-## Credits
-
-Adapted from [HuXn WebDev’s MERN e-commerce tutorial](https://www.youtube.com/watch?v=PRpTY5LS95M). This version adds Supabase sign-up and login, an email confirmation flow and a reproducible sample catalog.
